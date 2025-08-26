@@ -1,0 +1,15 @@
+{
+  "name": "adawn",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "install": "cd backend && uv run pip install -r requirements.txt && cd ../frontend && npm install",
+    "frontend:dev": "cd frontend && npm run dev",
+    "backend:dev": "cd backend && fastapi dev main.py",
+    "dev": "concurrently \"npm run frontend:dev\" \"npm run backend:dev\""
+  }
+}

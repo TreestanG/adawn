@@ -1,0 +1,22 @@
+# Python-generated files
+backend/__pycache__/
+backend/*.py[oc]
+backend/build/
+backend/dist/
+backend/wheels/
+backend/*.egg-info
+
+# Virtual environments
+backend/.venv
+
+# Node-generated files
+frontend/node_modules
+frontend/.next
+frontend/out
+frontend/next-env.d.ts
+frontend/build
+frontend/dist
+frontend/wheels
+frontend/wheels
+
+node_modules/
